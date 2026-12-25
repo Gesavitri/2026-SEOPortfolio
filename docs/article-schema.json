@@ -1,0 +1,39 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.example.com/guides/article-slug#article",
+      "mainEntityOfPage": "https://www.example.com/guides/article-slug",
+      "headline": "Article headline, identical to the visible H1",
+      "description": "One sentence that matches the page.",
+      "image": "https://www.example.com/images/article.jpg",
+      "author": { "@type": "Organization", "name": "Example Store", "url": "https://www.example.com/" },
+      "publisher": { "@type": "Organization", "name": "Example Store", "url": "https://www.example.com/" },
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-01-01",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://www.example.com/guides/article-slug#list",
+      "numberOfItems": 2,
+      "itemListOrder": "https://schema.org/ItemListOrderAscending",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "First item on the page", "url": "https://www.example.com/products/first" },
+        { "@type": "ListItem", "position": 2, "name": "Second item on the page", "url": "https://www.example.com/products/second" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.example.com/guides/article-slug#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "A question that is visible on the page?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The same answer, word for word, that the reader sees." }
+        }
+      ]
+    }
+  ]
+}
